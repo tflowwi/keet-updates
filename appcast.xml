@@ -3,28 +3,40 @@
     <channel>
         <title>Keet</title>
         <item>
-            <title>2.1.2</title>
-            <pubDate>Tue, 27 Oct 2026 17:28:12 +0100</pubDate>
-            <sparkle:version>27</sparkle:version>
-            <sparkle:shortVersionString>2.1.2</sparkle:shortVersionString>
+            <title>2.2.0</title>
+            <pubDate>Mon, 30 Nov 2026 10:43:29 +0100</pubDate>
+            <sparkle:version>28</sparkle:version>
+            <sparkle:shortVersionString>2.2.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description sparkle:format="markdown"><![CDATA[## Nouveautés
 
-- **Un guide vous présente la dictée et les visios.** Il s'ouvre une fois après la mise à jour,
-  vous fait essayer la dictée et autoriser les visios. Il se ferme quand vous voulez.
-- **La dictée est activée pour tout le monde.** Maintenez fn, parlez, relâchez : le texte s'écrit
-  là où vous tapez. Elle se coupe dans les Réglages.
-- **Les mises à jour s'installent toutes seules.** Quand une nouvelle version est prête, Keeti vous
-  le dit (une notification, une ligne dans l'île) et l'installe en un clic.
-- **Keeti s'ouvre avec votre session**, pour que la dictée soit toujours là. Ça se coupe dans les
+- **Une fenêtre Keeti, ouverte par l'icône du Dock.** L'accueil, toutes vos réunions par jour, et
+  pour chacune son compte rendu, son transcript et qui a parlé. Les Réglages y sont rangés.
+- **Le compte rendu, le transcript et le dossier de chaque réunion s'ouvrent depuis Keeti.** Plus
+  rien n'est copié dans Documents ; les copies déjà faites y restent.
+- **Nommer une voix se fait en lisant ce qu'elle a dit.** « Qui parlait ? » montre ses phrases, et
+  le compte rendu se réécrit avec les noms.
+- **Plus de question au démarrage d'un enregistrement.** Keeti compte les voix lui-même, et
+  « Corriger » sur le compte rendu change le nombre de voix si besoin.
+- **Keeti apprend votre voix pendant vos dictées**, pour vous reconnaître en réunion. « Oublier ma
+  voix » reste dans les Réglages.
+- **Quatorze jours de Keeti Pro offerts, sans carte bancaire.** Keeti vous prévient quelques jours
+  avant la fin.
+- **La dictée gratuite compte jusqu'à 2 000 mots par semaine**, et repart chaque lundi.
+- **Un nouvel accueil pour les nouveaux utilisateurs** : on essaie la dictée et une courte réunion,
+  sans rien lire.
+- Le raccourci global n'est plus affiché dans l'île ; il marche toujours, et se règle dans les
   Réglages.
 
 ## Corrections
 
-- La première dictée après l'ouverture de Keeti n'attend plus le chargement du modèle.
+- Un enregistrement où personne n'a parlé ne s'affiche plus comme une panne : Keeti le dit
+  simplement, et vous indique le micro quand l'enregistrement était long.
+- La pastille de la dictée s'affiche de nouveau sur une app en plein écran, même quand Keeti est
+  ouvert depuis plusieurs jours.
 ]]></description>
-            <enclosure url="https://github.com/tflowwi/keet-updates/releases/download/v2.1.2/Keeti-2.1.2.dmg" length="28537168" type="application/octet-stream" sparkle:edSignature="L/yrd5Tt2LO4nDo2+PE+yiJChK4V0fm6naShlUQ7UAYb1LMmwTAKBQYe2sw/IR/7Hueuc6AYpVi96kfd+V+DBA=="/>
+            <enclosure url="https://github.com/tflowwi/keet-updates/releases/download/v2.2.0/Keeti-2.2.0.dmg" length="29203482" type="application/octet-stream" sparkle:edSignature="7m1VjwB2r9XioGyn4f6SLNeyb+OlP6dYk+QNoQnMBuNZaj97x5aPL5WXcQHw9xwc2N4LpePn5uehLNjXf+NEBg=="/>
         </item>
     </channel>
 </rss>
