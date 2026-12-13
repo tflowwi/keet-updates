@@ -3,40 +3,34 @@
     <channel>
         <title>Keet</title>
         <item>
-            <title>2.2.0</title>
-            <pubDate>Mon, 30 Nov 2026 10:43:29 +0100</pubDate>
-            <sparkle:version>28</sparkle:version>
-            <sparkle:shortVersionString>2.2.0</sparkle:shortVersionString>
+            <title>2.3.0</title>
+            <pubDate>Sun, 13 Dec 2026 22:08:31 +0100</pubDate>
+            <sparkle:version>29</sparkle:version>
+            <sparkle:shortVersionString>2.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description sparkle:format="markdown"><![CDATA[## Nouveautés
 
-- **Une fenêtre Keeti, ouverte par l'icône du Dock.** L'accueil, toutes vos réunions par jour, et
-  pour chacune son compte rendu, son transcript et qui a parlé. Les Réglages y sont rangés.
-- **Le compte rendu, le transcript et le dossier de chaque réunion s'ouvrent depuis Keeti.** Plus
-  rien n'est copié dans Documents ; les copies déjà faites y restent.
-- **Nommer une voix se fait en lisant ce qu'elle a dit.** « Qui parlait ? » montre ses phrases, et
-  le compte rendu se réécrit avec les noms.
-- **Plus de question au démarrage d'un enregistrement.** Keeti compte les voix lui-même, et
-  « Corriger » sur le compte rendu change le nombre de voix si besoin.
-- **Keeti apprend votre voix pendant vos dictées**, pour vous reconnaître en réunion. « Oublier ma
-  voix » reste dans les Réglages.
-- **Quatorze jours de Keeti Pro offerts, sans carte bancaire.** Keeti vous prévient quelques jours
-  avant la fin.
-- **La dictée gratuite compte jusqu'à 2 000 mots par semaine**, et repart chaque lundi.
-- **Un nouvel accueil pour les nouveaux utilisateurs** : on essaie la dictée et une courte réunion,
-  sans rien lire.
-- Le raccourci global n'est plus affiché dans l'île ; il marche toujours, et se règle dans les
-  Réglages.
+- **Nommer une voix se fait à côté du compte rendu.** Le panneau « Qui a parlé » montre ce que
+  chacun a dit ; un nom donné réécrit le compte rendu, et « Annuler » reste six secondes.
+- **L'île montre « Démarrage » dès le clic**, et un enregistrement ne dépend plus d'un agenda lent
+  pour commencer.
+- **« Copier » garde la mise en forme** : un compte rendu collé dans un mail ou un CRM garde ses
+  titres et ses listes.
+- **Un envoi qui n'est pas parti se réessaie depuis l'Accueil.**
+- Réglages › Voix réunit votre nom, votre e-mail et « Apprendre ma voix pendant mes dictées ».
+  L'exercice « Apprends-moi ta voix » disparaît.
 
 ## Corrections
 
-- Un enregistrement où personne n'a parlé ne s'affiche plus comme une panne : Keeti le dit
-  simplement, et vous indique le micro quand l'enregistrement était long.
-- La pastille de la dictée s'affiche de nouveau sur une app en plein écran, même quand Keeti est
-  ouvert depuis plusieurs jours.
+- Quitter Keeti pendant la rédaction d'un compte rendu ne bloque plus : Keeti se ferme et termine
+  le compte rendu au lancement suivant.
+- Les listes numérotées d’un compte rendu restent des listes dans le PDF et le navigateur.
+- Un enregistrement supprimé part à la Corbeille au lieu d'être effacé.
+- Keeti lancé pendant une visio capte de nouveau le son de l'appel quand macOS tardait à le lui
+  ouvrir : il réessaie au lieu de rester sur le micro seul.
 ]]></description>
-            <enclosure url="https://github.com/tflowwi/keet-updates/releases/download/v2.2.0/Keeti-2.2.0.dmg" length="29203482" type="application/octet-stream" sparkle:edSignature="7m1VjwB2r9XioGyn4f6SLNeyb+OlP6dYk+QNoQnMBuNZaj97x5aPL5WXcQHw9xwc2N4LpePn5uehLNjXf+NEBg=="/>
+            <enclosure url="https://github.com/tflowwi/keet-updates/releases/download/v2.3.0/Keeti-2.3.0.dmg" length="29303661" type="application/octet-stream" sparkle:edSignature="Re8VMnDvZQPkqpnImc6oR7i3mLRfrvusMyKEZg0lZYTsqwMU61YHwqHvRHNz4lDX5R2kx4rnJfkYgG1JcPQ8CA=="/>
         </item>
     </channel>
 </rss>
